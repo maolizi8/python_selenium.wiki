@@ -13,4 +13,5 @@ def finddevices():
         return deviceIds
     else:
         logger.error('没有找到手机，请检查')
-        return`
+        return
+`
